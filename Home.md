@@ -1,0 +1,1 @@
+The Art of Illusion ClothMaker plugin began its life as an example for the second edition of the book [Extending Art of Illusion](https://www.amazon.com/gp/product/1612950035). While the example code for the book will remain close to the original, the code here will incorporate improvements to the user interface and to the cloth simulation itself. 
